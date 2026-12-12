@@ -1,0 +1,51 @@
+[
+  {
+    "rows": 100,
+    "parseMs": 4.37,
+    "profileMs": 117.64,
+    "totalMs": 122.01,
+    "heapUsedMb": 13.6
+  },
+  {
+    "rows": 1000,
+    "parseMs": 3.63,
+    "profileMs": 28.35,
+    "totalMs": 31.98,
+    "heapUsedMb": 14.2
+  },
+  {
+    "rows": 10000,
+    "parseMs": 39.51,
+    "profileMs": 541.48,
+    "totalMs": 581,
+    "heapUsedMb": 25
+  },
+  {
+    "rows": 25000,
+    "parseMs": 282.94,
+    "profileMs": 1151.73,
+    "totalMs": 1434.67,
+    "heapUsedMb": 24.5
+  },
+  {
+    "rows": 50000,
+    "parseMs": 652.99,
+    "profileMs": 823.36,
+    "totalMs": 1476.35,
+    "heapUsedMb": 71.7
+  },
+  {
+    "rows": 100000,
+    "parseMs": 218.29,
+    "profileMs": 815.47,
+    "totalMs": 1033.76,
+    "heapUsedMb": 108.4
+  },
+  {
+    "rows": 250000,
+    "parseMs": 536.63,
+    "profileMs": 1501.18,
+    "totalMs": 2037.81,
+    "heapUsedMb": 151.4
+  }
+]
